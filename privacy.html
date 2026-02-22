@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerkl&auml;rung - FunkyPong</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0A0A0F;
+      color: #E8E6F0;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: #FF2D78;
+    }
+    h2 { font-size: 1.3rem; margin: 32px 0 12px; color: #00F0FF; }
+    h3 { font-size: 1.1rem; margin: 20px 0 8px; color: #D4FF00; }
+    p, li { color: #A0A0B0; margin-bottom: 12px; }
+    ul { padding-left: 24px; }
+    a { color: #FF2D78; }
+    .lang-switch {
+      margin-bottom: 32px;
+      display: flex;
+      gap: 12px;
+    }
+    .lang-switch a {
+      padding: 8px 16px;
+      background: #1A1A24;
+      border: 1px solid #3A3A4A;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .lang-switch a.active { border-color: #FF2D78; color: #FF2D78; }
+    .section { display: none; }
+    .section.active { display: block; }
+    .back { display: inline-block; margin-bottom: 24px; color: #A0A0B0; text-decoration: none; }
+    .back:hover { color: #FF2D78; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="index.html">&larr; Zur&uuml;ck</a>
+
+    <div class="lang-switch">
+      <a href="#" id="btn-de" class="active" onclick="showLang('de')">Deutsch</a>
+      <a href="#" id="btn-en" onclick="showLang('en')">English</a>
+    </div>
+
+    <!-- DEUTSCH -->
+    <div id="de" class="section active">
+      <h1>Datenschutzerkl&auml;rung</h1>
+      <p><em>Stand: Februar 2026</em></p>
+
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        Nussbit - Patrick Nu&szlig;baum<br>
+        Luxemburger Str. 320, 50937 K&ouml;ln<br>
+        E-Mail: p.nussbaum@nussbit.de
+      </p>
+
+      <h2>2. &Uuml;berblick</h2>
+      <p>FunkyPong ist eine 2v2 Beer Pong Companion App. Wir nehmen den Schutz deiner pers&ouml;nlichen Daten sehr ernst und verarbeiten so wenig personenbezogene Daten wie m&ouml;glich.</p>
+
+      <h2>3. Welche Daten wir erheben</h2>
+
+      <h3>3.1 Werbung (Google AdMob)</h3>
+      <p>Wir verwenden Google AdMob zur Anzeige von Werbung. AdMob kann folgende Daten erheben:</p>
+      <ul>
+        <li>Ger&auml;tekennungen (Werbe-ID)</li>
+        <li>IP-Adresse</li>
+        <li>Ger&auml;teinformationen (Modell, Betriebssystem)</li>
+        <li>Nutzungsdaten zur Personalisierung von Werbung</li>
+      </ul>
+      <p>Google verarbeitet diese Daten als Auftragsverarbeiter. Weitere Informationen: <a href="https://policies.google.com/privacy">Google Datenschutzerkl&auml;rung</a></p>
+      <p>Du kannst personalisierte Werbung in deinen Ger&auml;teeinstellungen deaktivieren.</p>
+
+      <h3>3.2 Google Fonts</h3>
+      <p>Die App l&auml;dt Schriftarten von Google-Fonts-Servern. Beim Laden der Schriften wird deine IP-Adresse an Google &uuml;bermittelt. Siehe: <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts FAQ</a></p>
+
+      <h3>3.3 Sprachausgabe (Text-to-Speech)</h3>
+      <p>Die Sprachausgabe wird lokal auf deinem Ger&auml;t verarbeitet. Es werden keine Textdaten an externe Server gesendet.</p>
+
+      <h3>3.4 Lokale Speicherung</h3>
+      <p>Wir speichern deine App-Einstellungen (Lautst&auml;rke, Sprache, Theme) lokal auf deinem Ger&auml;t mittels SharedPreferences. Diese Daten verlassen dein Ger&auml;t nicht.</p>
+
+      <h2>4. Daten die wir NICHT erheben</h2>
+      <ul>
+        <li>Keine Benutzerkonten oder Registrierung</li>
+        <li>Kein Analytics oder Tracking (&uuml;ber AdMob hinaus)</li>
+        <li>Keine Standortdaten</li>
+        <li>Keine pers&ouml;nlichen Informationen</li>
+        <li>Keine Cloud-Speicherung von Nutzerdaten</li>
+      </ul>
+
+      <h2>5. Deine Rechte (DSGVO)</h2>
+      <p>Du hast das Recht auf:</p>
+      <ul>
+        <li>Auskunft &uuml;ber deine personenbezogenen Daten</li>
+        <li>L&ouml;schung deiner Daten</li>
+        <li>Widerspruch gegen die Datenverarbeitung</li>
+        <li>Daten&uuml;bertragbarkeit</li>
+        <li>Beschwerde bei einer Aufsichtsbeh&ouml;rde</li>
+      </ul>
+
+      <h2>6. Kontakt</h2>
+      <p>Bei datenschutzbezogenen Fragen: p.nussbaum@nussbit.de</p>
+
+      <h2>7. &Auml;nderungen</h2>
+      <p>Wir k&ouml;nnen diese Datenschutzerkl&auml;rung aktualisieren. &Auml;nderungen werden in der App und auf dieser Website ver&ouml;ffentlicht.</p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="section">
+      <h1>Privacy Policy</h1>
+      <p><em>Last updated: February 2026</em></p>
+
+      <h2>1. Controller</h2>
+      <p>
+        Nussbit - Patrick Nussbaum<br>
+        Luxemburger Str. 320, 50937 Cologne, Germany<br>
+        Email: p.nussbaum@nussbit.de
+      </p>
+
+      <h2>2. Overview</h2>
+      <p>FunkyPong is a 2v2 Beer Pong companion app. We take your privacy seriously and process as little personal data as possible.</p>
+
+      <h2>3. Data We Collect</h2>
+
+      <h3>3.1 Advertising (Google AdMob)</h3>
+      <p>We use Google AdMob to display ads. AdMob may collect:</p>
+      <ul>
+        <li>Device identifiers (Advertising ID)</li>
+        <li>IP address</li>
+        <li>Device information (model, OS version)</li>
+        <li>Usage data for ad personalization</li>
+      </ul>
+      <p>Google processes this data as a data processor. For more information, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+      <p>You can opt out of personalized ads in your device settings.</p>
+
+      <h3>3.2 Google Fonts</h3>
+      <p>The app loads fonts from Google Fonts servers. When loading fonts, your IP address is transmitted to Google. See: <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts FAQ</a></p>
+
+      <h3>3.3 Text-to-Speech</h3>
+      <p>Text-to-Speech is processed locally on your device. No text data is sent to external servers.</p>
+
+      <h3>3.4 Local Storage</h3>
+      <p>We store your app settings (volume, language, theme) locally on your device using SharedPreferences. This data never leaves your device.</p>
+
+      <h2>4. Data We Do NOT Collect</h2>
+      <ul>
+        <li>No user accounts or registration</li>
+        <li>No analytics or tracking (beyond AdMob)</li>
+        <li>No location data</li>
+        <li>No personal information</li>
+        <li>No cloud storage of user data</li>
+      </ul>
+
+      <h2>5. Your Rights (GDPR)</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li>Access your personal data</li>
+        <li>Request deletion of your data</li>
+        <li>Object to data processing</li>
+        <li>Data portability</li>
+        <li>Lodge a complaint with a supervisory authority</li>
+      </ul>
+
+      <h2>6. Contact</h2>
+      <p>For privacy-related inquiries: p.nussbaum@nussbit.de</p>
+
+      <h2>7. Changes</h2>
+      <p>We may update this policy. Changes will be reflected in the app and on our website.</p>
+    </div>
+  </div>
+
+  <script>
+    function showLang(lang) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+      document.getElementById(lang).classList.add('active');
+      document.getElementById('btn-' + lang).classList.add('active');
+    }
+  </script>
+</body>
+</html>
